@@ -401,7 +401,7 @@ ${t.guide.warning}
 
 // A new cache name for every change, so old versions are cleaned up
 const cached = ['./', 'en/', 'guide/', 'en/guide/', ...ASSETS.map(asset), ...FILES];
-const release = hash(Object.values(files).join('') + FILES.filter((file) => !(file in files)).map((file) => hash(fs.readFileSync(path.join(root, file)))).join(''));
+const release = hash(Object.values(files).join('') + FILES.filter((file) => !(file in files)).map((file) => hash(file.endsWith('.svg') ? read(file) : fs.readFileSync(path.join(root, file)))).join(''));
 files['sw.js'] = read('src/sw.js').replace('__CACHE__', release).replace('__FILES__', JSON.stringify(cached, null, 2));
 
 const outdated = Object.keys(files).filter((file) => !fs.existsSync(path.join(root, file)) || read(file) !== files[file]);
