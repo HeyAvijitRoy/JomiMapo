@@ -1,7 +1,7 @@
 // Made by build.mjs from src/sw.js. Change that, not sw.js in the root.
 // Network first, so visitors always get the latest version; cache when offline.
 const PREFIX = 'jomimapo-';
-const CACHE = `${PREFIX}d83bf96533`;
+const CACHE = `${PREFIX}ae256786aa`;
 const OLD = 'jomimap-v1';
 const FILES = [
   "./",
