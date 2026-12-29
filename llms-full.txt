@@ -1,0 +1,165 @@
+# Jomi Mapo (জমি মাপ)
+
+> Jomi Mapo is a free, open-source web app that converts land measurements used in Bangladesh, such as bigha, katha, decimal, kani, gonda and acre. It is in Bengali and English.
+
+Jomi Mapo is made by [Avijit Roy](https://avijitroy.com/). It has 22 units, calculates an area from length and width, accepts Bengali and English digits, and works offline after the first visit. Results are for general guidance. For a deed or sale, the area must be confirmed with the land office or a surveyor.
+
+## Sizes it uses
+
+1 decimal (শতাংশ, শতক) = 435.6 square feet.
+
+- 1 chotak (ছটাক) = 0.1031 decimals
+- 1 katha (কাঠা) = 1.65 decimals
+- 1 bigha (বিঘা) = 33 decimals
+- 1 ojutangsho (অযুতাংশ) = 0.01 decimals
+- 1 acre (একর) = 100 decimals
+- 1 hectare (হেক্টর) = 247.1054 decimals
+- 1 square hat (বর্গহাত) = 0.005165 decimals
+- 1 square yards (বর্গগজ) = 0.02066 decimals
+- 1 square meters (বর্গমিটার) = 0.02471 decimals
+- 1 square links (বর্গলিংক) = 0.001 decimals
+- 1 square chains (বর্গচেইন) = 10 decimals
+- 1 kedar (কেদার) = 30 decimals
+- 1 hal (হাল) = 360 decimals
+- 20 gonda = 1 kani, 4 kora = 1 gonda, 3 kranti = 1 kora, 20 til = 1 kranti
+
+Sizes that depend on the area, so the user chooses:
+
+- Kani (কানি): 40 decimals (kaccha kani, কাচ্চা কানি), or 120 or 160 decimals (shai kani, সাই কানি)
+- Bigha (বিঘা): usually 33 decimals. 30, 48, 52 and 60 are also reported.
+- Pakhi (পাখি): 26, 30 or 35 decimals
+
+## Pages
+
+- [জমির মাপ ক্যালকুলেটর](https://avijitroy.com/JomiMapo/): বিঘা, কাঠা, শতাংশ, কানি, গন্ডা, একর ও বর্গফুটে জমির মাপ হিসাব করুন। কাচ্চা ও সাই কানি বেছে নেওয়া যায়, দৈর্ঘ্য ও প্রস্থ থেকেও জমির পরিমাণ বের হয়। বিনামূল্যে।
+- [Bangladesh land measurement converter](https://avijitroy.com/JomiMapo/en/): Convert land in Bangladesh between bigha, katha, decimal (shotok), kani, gonda, acre and square feet. Choose your local kani, or enter length and width. Free.
+- [জমির মাপের তালিকা](https://avijitroy.com/JomiMapo/guide/): ১ বিঘা, ১ কাঠা, ১ কানি, ১ গন্ডা ও ১ একরে কত শতাংশ ও কত বর্গফুট? কাচ্চা ও সাই কানির পার্থক্য, এলাকাভেদে বিঘার মাপ এবং জমি মাপার সূত্র।
+- [Land measurement units of Bangladesh](https://avijitroy.com/JomiMapo/en/guide/): How many decimals and square feet are in 1 bigha, katha, kani, gonda and acre? The two kinds of kani, local sizes of a bigha, and how to calculate land area.
+
+## Source
+
+- [Source code](https://github.com/HeyAvijitRoy/JomiMapo): MIT License
+
+## Bangladesh land measurement converter
+
+Enter an area in bigha, katha, decimal, kani, gonda, acre or square feet, and see it in every other unit. You can choose the size of a kani and a bigha in your area.
+
+### How many decimals is 1 bigha?
+
+Usually 1 bigha = 33 decimals = 20 katha. In some areas a bigha is counted as 30, 48, 52 or 60 decimals.
+
+### How many decimals is 1 katha?
+
+1 katha = 1.65 decimals, or about 720 square feet. 16 chotak make 1 katha, and 20 katha make 1 bigha.
+
+### How many decimals is 1 kani?
+
+It depends on the area. A kaccha kani is 40 decimals. A shai kani is 120 decimals in some places and 160 in others. Find out which one is used in your area first.
+
+### How many decimals and bigha is 1 acre?
+
+1 acre = 100 decimals = 43,560 square feet. With a bigha of 33 decimals, 1 acre is about 3.03 bigha.
+
+### How many square feet is 1 decimal?
+
+1 decimal = 435.6 square feet = 40.47 square meters = 1,000 square links. Decimal, shotok and shotangsho are names for the same size.
+
+### Can I use the result for a deed?
+
+Use it to get an idea. Before you buy, sell or register land, check the area in the khatiyan, and confirm it with the land office or a surveyor.
+
+### Is what I type sent anywhere?
+
+No. Everything is calculated on your own device. The website uses Google Analytics to count visits, but the numbers you type are not sent to it.
+
+### Does it work offline?
+
+Yes. After you have opened it once, it also works without an internet connection.
+
+## Land measurement units of Bangladesh
+
+Alongside the official units, Bangladesh uses many local ones. A unit with the same name is not the same size everywhere, so take special care with kani and bigha.
+
+16 chotak = 1 katha. 20 katha = 1 bigha. The bigha here is 33 decimals.
+
+20 til = 1 kranti. 3 kranti = 1 kora. 4 kora = 1 gonda. 20 gonda = 1 kani. When the size of the kani changes, so do gonda, kora, kranti and til.
+
+Decimal, shotok and shotangsho are the same size. 100 ojutangsho = 1 decimal, and 100 decimals = 1 acre.
+
+A bigha is usually 33 decimals. But 30 decimals is also reported for Tangail, 48 for Dinajpur, 52 for Faridpur and 60 for Rangpur.
+
+In Chittagong a kani is 40 or 160 decimals, and in Noakhali 120. A pakhi is 30 decimals in Tangail and 35 in Gazipur. Sylhet uses the kedar (30 decimals) and the hal (12 kedar).
+
+Sizes can differ even within a district. Before you agree on anything, write the area down in decimals.
+
+### Area from length and width
+
+1. Measure the length and width in feet. If the sides are not equal, add the two opposite sides and divide by 2.
+2. Multiply the average length by the average width to get square feet.
+3. Divide the square feet by 435.6 to get decimals.
+
+Example: a plot of 60 by 40 feet is 60 × 40 = 2,400 square feet. 2,400 ÷ 435.6 = about 5.51 decimals.
+
+This table is for general guidance. Before a deed, mutation or sale, confirm the area with the land office or a surveyor.
+
+## জমির মাপ ক্যালকুলেটর
+
+বিঘা, কাঠা, শতাংশ, কানি, গন্ডা, একর বা বর্গফুট: যেকোনো এককে জমির মাপ লিখুন, সব এককে হিসাব পেয়ে যাবেন। আপনার এলাকার কানি ও বিঘার মাপও বেছে নিতে পারবেন।
+
+### ১ বিঘা কত শতাংশ?
+
+প্রচলিত হিসাবে ১ বিঘা = ৩৩ শতাংশ = ২০ কাঠা। তবে কোনো কোনো এলাকায় ১ বিঘা ৩০, ৪৮, ৫২ বা ৬০ শতাংশও ধরা হয়।
+
+### ১ কাঠা কত শতাংশ?
+
+১ কাঠা = ১.৬৫ শতাংশ, অর্থাৎ প্রায় ৭২০ বর্গফুট। ১৬ ছটাকে ১ কাঠা এবং ২০ কাঠায় ১ বিঘা।
+
+### ১ কানি কত শতাংশ?
+
+এলাকাভেদে আলাদা। কাচ্চা কানি ৪০ শতাংশ। সাই কানি কোথাও ১২০ শতাংশ, কোথাও ১৬০ শতাংশ। হিসাবের আগে জেনে নিন আপনার এলাকায় কোনটি চলে।
+
+### ১ একর কত শতাংশ ও কত বিঘা?
+
+১ একর = ১০০ শতাংশ = ৪৩,৫৬০ বর্গফুট। ৩৩ শতাংশের বিঘা ধরলে ১ একর প্রায় ৩.০৩ বিঘা।
+
+### ১ শতাংশ কত বর্গফুট?
+
+১ শতাংশ = ৪৩৫.৬ বর্গফুট = ৪০.৪৭ বর্গমিটার = ১,০০০ বর্গলিংক। শতাংশ, শতক ও ডেসিমেল একই মাপের আলাদা নাম।
+
+### দলিলের কাজে কি এই হিসাব ব্যবহার করা যাবে?
+
+ধারণা পেতে ব্যবহার করতে পারেন। কেনাবেচা, দলিল বা নামজারির আগে খতিয়ান ও দাগের পরিমাণ দেখুন এবং ভূমি অফিস বা সার্ভেয়ারের কাছে যাচাই করে নিন।
+
+### আমি যা লিখি তা কি কোথাও পাঠানো হয়?
+
+না। সব হিসাব আপনার ফোন বা কম্পিউটারেই হয়। কতজন সাইটটি দেখেন তা জানতে Google Analytics ব্যবহার করা হয়, কিন্তু আপনার লেখা মাপ সেখানে যায় না।
+
+### ইন্টারনেট ছাড়া কি চলে?
+
+হ্যাঁ। একবার খোলার পর ইন্টারনেট না থাকলেও এটি কাজ করে।
+
+## জমির মাপের তালিকা
+
+বাংলাদেশে জমির মাপে সরকারি হিসাবের পাশাপাশি নানা স্থানীয় একক চলে। একই নামের একক সব এলাকায় সমান নয়, তাই কানি ও বিঘার হিসাবে বিশেষ খেয়াল রাখুন।
+
+১৬ ছটাক = ১ কাঠা। ২০ কাঠা = ১ বিঘা। এখানে বিঘা ধরা হয়েছে ৩৩ শতাংশ।
+
+২০ তিল = ১ ক্রান্তি। ৩ ক্রান্তি = ১ কড়া। ৪ কড়া = ১ গন্ডা। ২০ গন্ডা = ১ কানি। কানির মাপ বদলালে গন্ডা, কড়া, ক্রান্তি ও তিলের মাপও বদলায়।
+
+শতাংশ, শতক ও ডেসিমেল একই মাপ। ১০০ অযুতাংশ = ১ শতাংশ, আর ১০০ শতাংশ = ১ একর।
+
+বিঘা সাধারণত ৩৩ শতাংশ। তবে টাঙ্গাইলে ৩০, দিনাজপুরে ৪৮, ফরিদপুরে ৫২ এবং রংপুরে ৬০ শতাংশের হিসাবও পাওয়া যায়।
+
+চট্টগ্রামে কানি ৪০ বা ১৬০ শতাংশ, আর নোয়াখালীতে ১২০ শতাংশ ধরা হয়। পাখি টাঙ্গাইলে ৩০ এবং গাজীপুরে ৩৫ শতাংশ। সিলেটে চলে কেদার (৩০ শতাংশ) ও হাল (১২ কেদার)।
+
+একই জেলার ভেতরেও মাপ আলাদা হতে পারে। তাই কথা পাকা করার আগে মাপটি শতাংশে লিখে নিন।
+
+### দৈর্ঘ্য ও প্রস্থ থেকে জমির পরিমাণ
+
+1. দৈর্ঘ্য ও প্রস্থ ফুটে মাপুন। চার বাহু সমান না হলে বিপরীত দুই বাহু যোগ করে ২ দিয়ে ভাগ করুন।
+2. গড় দৈর্ঘ্যকে গড় প্রস্থ দিয়ে গুণ করলে বর্গফুট পাবেন।
+3. বর্গফুটকে ৪৩৫.৬ দিয়ে ভাগ করলে শতাংশ পাবেন।
+
+উদাহরণ: দৈর্ঘ্য ৬০ ফুট ও প্রস্থ ৪০ ফুট হলে ৬০ × ৪০ = ২,৪০০ বর্গফুট। ২,৪০০ ÷ ৪৩৫.৬ = প্রায় ৫.৫১ শতাংশ।
+
+এই তালিকা ধারণার জন্য। দলিল, নামজারি বা কেনাবেচার আগে ভূমি অফিস বা সার্ভেয়ারের কাছে যাচাই করুন।

@@ -1,0 +1,141 @@
+@font-face { font-family: "Noto Sans Bengali"; src: url(../fonts/bengali.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+200C-200D, U+20B9, U+25CC; }
+@font-face { font-family: "Noto Sans Bengali"; src: url(../fonts/latin.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-200B, U+200E-206F, U+20AC, U+2122, U+2212, U+2215; }
+
+/* River blue and mustard, from the map logo and a mustard field */
+:root {
+  color-scheme: light;
+  --page: #ffffff;
+  --soft: #e9f3f7;
+  --ink: #12323f;
+  --muted: #4d6873;
+  --line: #7f99a3;
+  --rule: #c8d9df;
+  --blue: #1d6f8f;
+  --blue-dark: #155872;
+  --on-blue: #ffffff;
+  --mustard: #f4c33f;
+  --bad: #a3271c;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0e2029;
+  --soft: #17313d;
+  --ink: #eaf3f6;
+  --muted: #a7bfc9;
+  --line: #6a8793;
+  --rule: #2b4855;
+  --blue: #1f6f8e;
+  --blue-dark: #2a85a8;
+  --bad: #ff9d90;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0 auto; max-width: 1120px; padding: 0 22px; font: 400 17px/1.65 "Noto Sans Bengali", "Segoe UI", sans-serif; color: var(--ink); background: var(--page); overflow-wrap: break-word; }
+h1, h2, h3 { margin: 0; font-weight: 700; line-height: 1.3; text-wrap: balance; }
+h1 { font-size: clamp(30px, 4.6vw, 48px); }
+h2 { font-size: 25px; }
+h3 { font-size: 18px; }
+p { margin: 0; }
+a { color: inherit; text-underline-offset: .22em; }
+a:hover { text-decoration-thickness: 2px; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.muted { color: var(--muted); font-size: 15px; }
+
+.top { display: flex; align-items: center; gap: 12px; padding: 16px 0; }
+.brand { display: flex; align-items: center; gap: 10px; margin-right: auto; font-size: 21px; font-weight: 700; text-decoration: none; }
+.brand img { border-radius: 5px; }
+.language { padding: 9px 14px; font-weight: 600; }
+.theme-button { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 50%; background: none; }
+.theme-button:hover { background: var(--soft); }
+[data-theme="light"] .for-dark, [data-theme="dark"] .for-light { display: none; }
+
+.intro { padding: clamp(14px, 3vw, 34px) 0 clamp(22px, 3vw, 34px); }
+.intro p { max-width: 40em; margin-top: 12px; font-size: 18px; color: var(--muted); }
+
+/* The converter: what you have on the left, the answer on the map on the right */
+.tool { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); border-radius: 12px; overflow: hidden; background: var(--soft); }
+.entry { padding: clamp(18px, 3vw, 30px); }
+.modes { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; padding: 0; border: 0; }
+.modes label { position: relative; }
+.modes input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.modes span { display: block; padding: 8px 15px; border: 1px solid var(--line); border-radius: 6px; font-weight: 600; }
+.modes input:checked + span { color: var(--page); background: var(--ink); border-color: var(--ink); }
+.modes input:focus-visible + span { outline: 3px solid var(--ink); outline-offset: 2px; }
+
+.field { display: block; margin-bottom: 16px; }
+.field > span { display: block; margin-bottom: 5px; font-weight: 600; }
+.field input, .field select { width: 100%; height: 50px; padding: 0 14px; border: 1px solid var(--line); border-radius: 7px; background: var(--page); }
+.field input { font-size: 20px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+.swap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: end; }
+.swap .field { margin: 0; }
+.swap button { display: grid; place-items: center; width: 50px; height: 50px; border: 1px solid var(--line); border-radius: 7px; background: var(--page); }
+.swap button:hover { background: var(--rule); }
+.local { margin: 16px 0 0; padding: 14px 16px; border-left: 5px solid var(--mustard); background: var(--page); }
+.local .field { margin: 0; }
+.local .muted { margin-top: 8px; }
+.error { margin-bottom: 14px; color: var(--bad); font-weight: 600; }
+
+.answer { position: relative; display: flex; flex-direction: column; justify-content: center; min-height: 330px; padding: clamp(20px, 3.5vw, 38px); color: var(--on-blue); background: var(--blue); overflow: hidden; }
+.answer > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.answer > div { position: relative; }
+.answer output { display: block; font-size: clamp(32px, 4.8vw, 52px); font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
+.answer .prompt { font-size: 24px; font-weight: 600; line-height: 1.45; }
+.answer ul { margin: 14px 0 0; padding: 0; list-style: none; font-size: 18px; }
+.answer li::before { content: "= "; }
+.answer .square { margin-top: 12px; }
+.copy { margin-top: 20px; padding: 8px 18px; border: 1px solid; border-radius: 6px; font-weight: 600; background: var(--blue); }
+.copy:hover { background: var(--blue-dark); }
+.parcels { fill: none; stroke: #ffffff; stroke-opacity: .2; stroke-width: 2; }
+.parcels .mine { fill: var(--mustard); fill-opacity: .95; stroke: none; }
+
+section { margin-top: clamp(46px, 6.5vw, 76px); }
+.table-wrap { margin-top: 16px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+thead th { font-size: 15px; color: var(--muted); }
+tbody th { font-weight: 600; }
+td { font-variant-numeric: tabular-nums; }
+.all { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; margin: 16px 0 0; }
+.all div { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid var(--rule); }
+.all dt { font-weight: 600; }
+.all dt small { font-weight: 400; color: var(--muted); }
+.all dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
+.faq { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 52px; margin-top: 20px; }
+.faq p { margin-top: 5px; }
+.article { max-width: 780px; padding-top: 22px; }
+.article section { margin-top: 44px; }
+.article p { margin-top: 12px; }
+.article ul { padding-left: 1.2em; }
+:lang(bn) ol { list-style-type: bengali; }
+.more { margin-top: 14px; font-weight: 600; }
+
+.support { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; padding: 26px 30px; border-radius: 12px; background: var(--soft); }
+.support p { max-width: 32em; margin-top: 8px; }
+.support-links { display: flex; flex-wrap: wrap; gap: 12px; }
+.support-links a { display: flex; align-items: center; gap: 7px; padding: 9px 18px; border: 1px solid; border-radius: 6px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.support-links img { width: auto; height: 20px; }
+.support-links .paypal { color: #ffffff; background: #273b66; border-color: #273b66; }
+.support-links .paypal:hover { background: #35508a; }
+/* White in dark mode too: the Ko-fi logo has black letters */
+.support-links .ko-fi { color: #12323f; background: #ffffff; border-color: #7f99a3; }
+.support-links .ko-fi:hover { background: #e9f3f7; }
+
+footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 40px; margin-top: clamp(44px, 6vw, 72px); padding: 26px 0 34px; border-top: 1px solid var(--rule); }
+footer img { display: block; }
+[data-theme="light"] footer img.for-dark, [data-theme="dark"] footer img.for-light { display: none; }
+footer p { display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 15px; }
+
+#toast { position: fixed; right: 22px; bottom: 22px; z-index: 5; max-width: calc(100vw - 44px); padding: 11px 17px; border-radius: 7px; color: var(--page); background: var(--ink); opacity: 0; visibility: hidden; transition: opacity .2s, visibility .2s; }
+#toast.show { opacity: 1; visibility: visible; }
+
+@media (max-width: 800px) {
+  .tool, .faq, .all { grid-template-columns: minmax(0, 1fr); }
+  .answer { min-height: 250px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+@media (forced-colors: active) { .modes input:checked + span { outline: 3px solid; } .answer { border: 2px solid; } }

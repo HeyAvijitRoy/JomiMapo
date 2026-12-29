@@ -1,83 +1,94 @@
-# JomiMapo
+<div align="center">
 
-**Jomi Mapo** is a **frontend-only**, ultra-responsive web app for converting Bangladeshi land measurements between all traditional units (Bigha, Katha, Decimal, Shotok, etc.) and standard SI/Imperial units (Square Feet, Square Meter, Acre, Hectare).
+<a href="https://avijitroy.com/JomiMapo/"><img src="images/JomiMap-Logo.svg" alt="Jomi Mapo logo" width="96" height="96"></a>
 
-![JomiMap Screenshot](images/screenshot.png)
+# জমি মাপ · Jomi Mapo
 
----
+**বাংলাদেশের জমির মাপ ক্যালকুলেটর**
 
-## Features
+Convert land measurements in Bangladesh between bigha, katha, decimal, kani, gonda, acre and more. In বাংলা and English.
 
-- **Instant Conversion**: Convert any value between 20+ land units in real-time.  
-- **Lightweight & Fast**: Pure HTML/CSS/JavaScript—no backend required.  
-- **Mobile-First Design**: Fits full mobile viewport with minimal margins; largely scroll-free on most devices.  
-- **Language Toggle**: Seamlessly switch between **English** and **বাংলা**, including localized unit names, labels, and numerals.  
-- **Swap Units**: One-click swap between “From” and “To” units.  
-- **Remember Preference**: Remembers last-used language in `localStorage`.  
-- **Offline-Ready**: Bootstrap and dependencies are hosted locally—zero calls to third-party CDNs.  
+[![Website](https://img.shields.io/badge/website-avijitroy.com%2FJomiMapo-1d6f8f?style=flat-square)](https://avijitroy.com/JomiMapo/) [![Languages](https://img.shields.io/badge/languages-বাংলা%20%7C%20English-12323f?style=flat-square)](https://avijitroy.com/JomiMapo/en/) [![License: MIT](https://img.shields.io/badge/license-MIT-f4c33f?style=flat-square)](LICENSE)
 
----
+[![বাংলায় খুলুন](https://img.shields.io/badge/বাংলায়_খুলুন-1d6f8f?style=for-the-badge)](https://avijitroy.com/JomiMapo/) [![Open in English](https://img.shields.io/badge/Open_in_English-12323f?style=for-the-badge)](https://avijitroy.com/JomiMapo/en/)
 
-## Tech Stack
+[Features](#-features) &nbsp;•&nbsp; [Sizes](#-sizes-it-uses) &nbsp;•&nbsp; [Privacy](#-privacy) &nbsp;•&nbsp; [Development](#%EF%B8%8F-development) &nbsp;•&nbsp; [Measurement table](https://avijitroy.com/JomiMapo/en/guide/)
 
-- **HTML5** & **CSS3**  
-- **[Bootstrap 5](css/bootstraps/bootstrap.min.css)** for layout & components (locally hosted)  
-- **[Bootstrap Icons](css/bootstraps/bootstrap-icons.css)** for UI icons (locally hosted)  
-- **Vanilla JavaScript** for conversion logic and localization  
+<br>
 
----
+<img src="images/share-bn.png" alt="Jomi Mapo showing that 2.5 bigha is 82.5 decimals" width="820">
 
-## Installation & Running
+</div>
 
-1. **Clone this repository**:  
-   ```bash
-   git clone https://github.com/arkabyo/JomiMap.git
-   cd JomiMap
-   ```
-2. **Serve `index.html`**  
-    - Open `index.html` directly in your browser, or  
-    - Use a local server (e.g., [VSCode Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer))
+## ✨ Features
 
-3. **(Optional) Deploy**  
-   - Host on **GitHub Pages**, **Netlify**, or **Firebase Hosting**—no additional configuration needed since all assets are local.  
+| Feature | What it does |
+|---|---|
+| 📐 **22 units** | Bigha, katha, chotak, decimal, kani, gonda, kora, kranti, til, acre, hectare, square feet and more |
+| 📍 **Local sizes** | Choose the size of a kani, bigha or pakhi in your area |
+| 📏 **Length and width** | Calculates the area of a plot, also when opposite sides differ |
+| 🔢 **Bengali and English digits** | Type ২.৫ or 2.5 |
+| 📴 **Works offline** | After the first visit |
+| 🌗 **Light and dark mode** | On phones and computers |
 
----
+## 📍 Sizes it uses
 
-## Usage
+1 decimal (শতাংশ, শতক) = 435.6 square feet. 1 bigha = 20 katha = 33 decimals. 1 acre = 100 decimals.
 
-1. Open **`index.html`** in your browser.  
-2. Select **language** (English/বাংলা) from the top-right dropdown.  
-3. Enter a numeric value.  
-4. Choose **“From Unit”** and **“To Unit”** from dropdowns.  
-5. View the instant conversion result.  
-6. Click the **swap icon** to reverse units.  
+Some units are not the same size everywhere, so people choose:
 
----
+| Unit | Sizes |
+|---|---|
+| Kani (কানি) | 40 decimals (কাচ্চা কানি), or 120 or 160 decimals (সাই কানি) |
+| Bigha (বিঘা) | 33 decimals, or 30, 48, 52 or 60 |
+| Pakhi (পাখি) | 30, 26 or 35 decimals |
 
-## Language & Localization
+The sources are in the [measurement table](https://avijitroy.com/JomiMapo/en/guide/). Do you know another size from your area? Please [open an issue](https://github.com/HeyAvijitRoy/JomiMapo/issues).
 
-- **English**: Default on first load  
-- **বাংলা**: Translated labels, unit names, and **Bengali numerals** via a digit-mapping function  
-- **Preference** persists in `localStorage`  
+> Results are for general guidance. Before a deed or sale, confirm the area with the land office or a surveyor.
 
----
+## 🔒 Privacy
 
-## Contributing
+Everything is calculated on your own device. The website counts visits with Google Analytics, but the numbers you type are not sent to it.
 
-Contributions are welcome! Feel free to:
+## 🛠️ Development
 
-- Report issues or suggest new units  
-- Improve UI styling or accessibility  
-- Add more languages or features (area calculator page, mapping overlays)  
+The pages are made from one source. Don't change the `.html` files, `sitemap.xml`, `manifest.json`, `sw.js` or the `llms` files by hand.
 
-Please fork the repo and open a PR. 👩‍💻👨‍💻
+| File | What is in it |
+|---|---|
+| `src/content.mjs` | All texts in Bengali and English |
+| `js/units.js` | The units and their sizes |
+| `js/app.js`, `css/style.css` | The converter and its look |
+| `build.mjs` | Makes the pages |
 
----
+With Node 22 or later, and nothing to install:
+
+```bash
+node build.mjs                    # make the pages
+node --test tests/site.test.js    # run the tests
+```
+
+## ☕ Support Jomi Mapo
+
+Jomi Mapo is free, open source, and ad-free. If it’s saved you time, buying me a coffee helps me keep improving it.
+
+[![Support Jomi Mapo on Ko-fi](https://img.shields.io/badge/Ko--fi-99423D?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/heyavijitroy) [![Support Jomi Mapo with PayPal](https://img.shields.io/badge/PayPal-273B66?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=BH8LPC5J78KAQ&no_recurring=0&item_name=Jomi+Mapo&currency_code=USD)
 
 ## 📄 License
 
-This project is released under the [MIT License](LICENSE).
+[MIT](LICENSE). The Noto Sans Bengali font has its own [license](fonts/OFL.txt).
 
----
+<div align="center">
+<br>
 
-**Happy land measuring!** 
+<a href="https://avropi.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/by-avropi-labs-for-dark.svg">
+    <img src="images/by-avropi-labs-for-light.svg" alt="by AvroPi Labs" width="234" height="44">
+  </picture>
+</a>
+
+Made in New York by [Avijit Roy](https://avijitroy.com)
+
+</div>

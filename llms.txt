@@ -1,0 +1,45 @@
+# Jomi Mapo (জমি মাপ)
+
+> Jomi Mapo is a free, open-source web app that converts land measurements used in Bangladesh, such as bigha, katha, decimal, kani, gonda and acre. It is in Bengali and English.
+
+Jomi Mapo is made by [Avijit Roy](https://avijitroy.com/). It has 22 units, calculates an area from length and width, accepts Bengali and English digits, and works offline after the first visit. Results are for general guidance. For a deed or sale, the area must be confirmed with the land office or a surveyor.
+
+## Sizes it uses
+
+1 decimal (শতাংশ, শতক) = 435.6 square feet.
+
+- 1 chotak (ছটাক) = 0.1031 decimals
+- 1 katha (কাঠা) = 1.65 decimals
+- 1 bigha (বিঘা) = 33 decimals
+- 1 ojutangsho (অযুতাংশ) = 0.01 decimals
+- 1 acre (একর) = 100 decimals
+- 1 hectare (হেক্টর) = 247.1054 decimals
+- 1 square hat (বর্গহাত) = 0.005165 decimals
+- 1 square yards (বর্গগজ) = 0.02066 decimals
+- 1 square meters (বর্গমিটার) = 0.02471 decimals
+- 1 square links (বর্গলিংক) = 0.001 decimals
+- 1 square chains (বর্গচেইন) = 10 decimals
+- 1 kedar (কেদার) = 30 decimals
+- 1 hal (হাল) = 360 decimals
+- 20 gonda = 1 kani, 4 kora = 1 gonda, 3 kranti = 1 kora, 20 til = 1 kranti
+
+Sizes that depend on the area, so the user chooses:
+
+- Kani (কানি): 40 decimals (kaccha kani, কাচ্চা কানি), or 120 or 160 decimals (shai kani, সাই কানি)
+- Bigha (বিঘা): usually 33 decimals. 30, 48, 52 and 60 are also reported.
+- Pakhi (পাখি): 26, 30 or 35 decimals
+
+## Pages
+
+- [জমির মাপ ক্যালকুলেটর](https://avijitroy.com/JomiMapo/): বিঘা, কাঠা, শতাংশ, কানি, গন্ডা, একর ও বর্গফুটে জমির মাপ হিসাব করুন। কাচ্চা ও সাই কানি বেছে নেওয়া যায়, দৈর্ঘ্য ও প্রস্থ থেকেও জমির পরিমাণ বের হয়। বিনামূল্যে।
+- [Bangladesh land measurement converter](https://avijitroy.com/JomiMapo/en/): Convert land in Bangladesh between bigha, katha, decimal (shotok), kani, gonda, acre and square feet. Choose your local kani, or enter length and width. Free.
+- [জমির মাপের তালিকা](https://avijitroy.com/JomiMapo/guide/): ১ বিঘা, ১ কাঠা, ১ কানি, ১ গন্ডা ও ১ একরে কত শতাংশ ও কত বর্গফুট? কাচ্চা ও সাই কানির পার্থক্য, এলাকাভেদে বিঘার মাপ এবং জমি মাপার সূত্র।
+- [Land measurement units of Bangladesh](https://avijitroy.com/JomiMapo/en/guide/): How many decimals and square feet are in 1 bigha, katha, kani, gonda and acre? The two kinds of kani, local sizes of a bigha, and how to calculate land area.
+
+## Source
+
+- [Source code](https://github.com/HeyAvijitRoy/JomiMapo): MIT License
+
+## Optional
+
+- [The texts of this website](https://avijitroy.com/JomiMapo/llms-full.txt)
